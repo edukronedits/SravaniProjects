@@ -1,0 +1,2 @@
+vector_store_path: /data/vector_store/index.faiss
+llm_model: openai-gpt-4

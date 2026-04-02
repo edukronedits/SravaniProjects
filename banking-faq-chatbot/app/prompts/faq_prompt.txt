@@ -1,0 +1,3 @@
+Q: {question}
+Context: {context}
+Provide a concise, accurate answer, with references and compliance notes.

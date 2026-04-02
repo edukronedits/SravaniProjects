@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: banking-faq
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: banking-faq
+  template:
+    metadata:
+      labels:
+        app: banking-faq
+    spec:
+      containers:
+        - name: app
+          image: banking-faq:latest
+          ports:
+            - containerPort: 8080
