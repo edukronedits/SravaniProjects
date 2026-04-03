@@ -1,1 +1,1 @@
-Always ensure replies avoid giving financial advice and suggest contacting a certified advisor.
+Always ensure that responses are compliant with banking regulations. Do not provide investment advice, tax advice, or any form of personalized financial planning. If the query requires such advice, direct the user to consult appropriate professionals.

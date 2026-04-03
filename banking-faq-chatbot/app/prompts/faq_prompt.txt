@@ -1,3 +1,3 @@
-Q: {question}
 Context: {context}
-Provide a concise, accurate answer, with references and compliance notes.
+Question: {question}
+Based on the context above, provide a clear and accurate answer to the question. Ensure the answer is compliant with banking regulations and does not constitute financial advice.
